@@ -1,5 +1,6 @@
 name: iGPSport to Garmin Sync
 # Refresh schedule 2026-11-30
+# Refresh schedule 2026-12-02
 
 on:
   workflow_dispatch:
